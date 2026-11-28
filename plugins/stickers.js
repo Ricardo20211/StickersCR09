@@ -19,7 +19,7 @@ ffmpeg.setFfmpegPath(require('../utils/ffmpegBin').resolveFfmpegPath());
 const MAX_STICKER_JOBS = 30;
 const FFMPEG_TIMEOUT = 2 * 60 * 1000;
 const DOWNLOAD_TIMEOUT = 2 * 60 * 1000;
-const MAX_VIDEO_DURATION = 12;
+const MAX_VIDEO_DURATION = 15;
 const MAX_FILE_SIZE = 10 * 1024 * 1024;
 const STICKER_SIZE = 512;
 const TARGET_ANIMATED = 480 * 1024;
@@ -27,8 +27,8 @@ const TARGET_STATIC = 280 * 1024;
 const WAVEFORM_BARS = 32;
 const FONT_SIZE = 48;
 const MAX_CHARS_PER_LINE = 13;
-const PACK_NAME = 'OPglobalBOT';
-const DEFAULT_PUBLISHER = 'ᴏɴᴇ ᴘɪᴇᴄᴇ ɢʟᴏʙᴀʟ ʙᴏᴛ';
+const PACK_NAME = 'Demetrio +506';
+const DEFAULT_PUBLISHER = 'Demetrio +506';
 
 const IMAGE_EXT = {
   'image/jpeg': 'jpg', 'image/jpg': 'jpg', 'image/png': 'png',
@@ -289,7 +289,7 @@ async function addExifMetadata(webpBuffer, creatorName) {
     const json = Buffer.from(JSON.stringify({
       'sticker-pack-id': crypto.randomBytes(32).toString('hex'),
       'sticker-pack-name': PACK_NAME,
-      'sticker-pack-publisher': creatorName ? ` ${creatorName}` : DEFAULT_PUBLISHER,
+      'sticker-pack-publisher': DEFAULT_PUBLISHER,
       emojis: ['🎭'],
     }), 'utf8');
     const exif = Buffer.concat([EXIF_HEADER, json]);
