@@ -1,4 +1,4 @@
-#bot stickers con sonido (Creador Demetrio+506)
+# botstickers con sonido (Creador Demetrio+506)
 
 **Español** | [English](README.en.md)
 
