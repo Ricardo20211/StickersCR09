@@ -1,4 +1,4 @@
-# botstickers con sonido
+#bot stickers con sonido (Creador Demetrio+506)
 
 **Español** | [English](README.en.md)
 
@@ -48,7 +48,7 @@ de la carpeta del bot, y no se sube a ningún lado.
 Para borrarla en Android, detén el bot y escribe esto en Termux:
 
 ```bash
-rm -rf ~/botstickers/baileys_auth_info
+rm -rf ~/StickersCR09/baileys_auth_info
 ```
 
 La carpeta está dentro del almacenamiento privado de Termux, así que no
@@ -228,8 +228,8 @@ Para que vaya más rápido:
 </details>
 
 # EL NUMERO TIENE QUE ESTAR TODO JUNTO CON CODIGO DE AREA DE PAÍS Y SIN ESPACIOS POR EJEMPLO:
-+502 1234 5678 : (Esto no debe tener espacios)
-+50212345678 : (Así tiene que quedar)
++507 1234 5678 : (Esto no debe tener espacios)
++50612345678 : (Así tiene que quedar)
 ## Termux
 
 ### Instalar
@@ -240,7 +240,7 @@ Instala Termux desde [F-Droid](https://f-droid.org/packages/com.termux/),
 y escribe:
 
 ```bash
-pkg update -y && pkg upgrade -y && pkg install -y git && git clone https://github.com/opgbl/botstickers ~/botstickers && cd ~/botstickers && bash start.sh
+pkg update -y && pkg upgrade -y && pkg install -y git && git clone https://github.com/Ricardo20211/StickersCR09 && cd ~/StickersCR09 && bash start.sh
 ```
 
 La primera vez instala todo lo necesario y te pregunta cómo vincular el
@@ -265,7 +265,7 @@ notificación de Termux.
 ### Volver a iniciar el bot
 
 ```bash
-cd ~/botstickers && bash start.sh
+cd ~/StickersCR09 && bash start.sh
 ```
 
 No hace falta vincularlo de nuevo: la sesión queda guardada en la carpeta
@@ -279,7 +279,7 @@ antes de iniciar. Así nunca quedan dos copias a la vez.
 Cuando haya una versión nueva, detén el bot y escribe:
 
 ```bash
-cd ~/botstickers && git pull && npm install --omit=dev --no-audit --no-fund && bash start.sh
+cd ~/StickersCR09 && git pull && npm install --omit=dev --no-audit --no-fund && bash start.sh
 ```
 
 No pierdes la sesión ni tus ajustes: la carpeta `baileys_auth_info`,
@@ -291,7 +291,7 @@ Si el bot no conecta, se desconecta todo el tiempo o cerraste la sesión
 en WhatsApp, borra la sesión y vuelve a vincularlo:
 
 ```bash
-rm -rf ~/botstickers/baileys_auth_info && cd ~/botstickers && bash start.sh
+rm -rf ~/StickersCR09/baileys_auth_info && cd ~/StickersCR09 && bash start.sh
 ```
 
 ### Eliminar el bot por completo
@@ -302,7 +302,7 @@ rm -rf ~/botstickers/baileys_auth_info && cd ~/botstickers && bash start.sh
 3. Borra la carpeta del bot:
 
    ```bash
-   rm -rf ~/botstickers
+   rm -rf ~/StickersCR09
    ```
 
 4. Opcional: si no usas Node.js ni ffmpeg para otra cosa, también puedes
