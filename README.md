@@ -98,10 +98,10 @@ https://github.com/user-attachments/assets/dbd03b35-76f3-4806-a1fa-f1958b2dbc60
 | --- | --- |
 | `#s` | Convierte una foto o video en sticker |
 | `#s "hola"` | Sticker con el texto "hola" abajo |
-| `#s <link>` | Sticker desde un link (TikTok, Facebook o X), recortado cuadrado y centrado |
+| `#s+a <link>` | Sticker desde un link (TikTok, Facebook o X), recortado cuadrado y centrado |
 | `#s <link> completo` | Igual, pero con el video completo centrado (sin recortar) |
-| `#a` | Sticker de video con sonido |
-| `#sa <link>` | Sticker con sonido desde un link |
+| `#s+a` | Sticker de video con sonido |
+| `#s+a <link>` | Sticker con sonido desde un link |
 | `#toimg` | Sticker a imagen |
 | `#tomp4` | Sticker animado a video |
 | `#recortar` | Recorta las dimensiones de un video a 1:1 |
@@ -147,7 +147,7 @@ con `#limite off`.
 | Límite | Qué pasa si alguien se pasa |
 | --- | --- |
 | 3 s entre un comando y otro | El bot ignora el comando |
-| 15 s entre conversiones pesadas (`#a`, `#tomp4`, `#recortar`, `#s <link>`) | El bot ignora el comando |
+| 15 s entre conversiones pesadas (`#s+a`, `#tomp4`, `#recortar`, `#s <link>`) | El bot ignora el comando |
 | 10 comandos cada 10 s por persona | Avisa cuánto falta |
 | 3 conversiones pesadas por minuto | Avisa cuánto falta |
 | 10 stickers por hora por persona | Avisa en cuántos minutos puede hacer más |
@@ -169,10 +169,10 @@ el número de un bloqueo.
 
 ### Stickers desde links
 
-Manda `#s` o `#a` seguido del link de un video, por ejemplo
+Manda `#s` o `#s+a` seguido del link de un video, por ejemplo
 `#s https://vm.tiktok.com/...`. El bot baja el video, le quita los bordes
 negros y lo recorta en cuadrado. Si agregas `completo`, no lo recorta y el
-video sale entero. Con `#a` el sticker lleva el sonido del video.
+video sale entero. Con `#s+a` el sticker lleva el sonido del video.
 
 Solo acepta links de TikTok, Facebook y X (Twitter). Con
 cualquier otro sitio responde que no está permitido.
