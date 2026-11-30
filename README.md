@@ -90,7 +90,6 @@ dos archivos se quedan en tu teléfono o en tu PC.
 
 ## Video tutorial que TikTok eliminó
 
-https://github.com/user-attachments/assets/dbd03b35-76f3-4806-a1fa-f1958b2dbc60
 
 ## Comandos
 
